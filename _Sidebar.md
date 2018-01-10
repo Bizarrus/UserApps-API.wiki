@@ -11,3 +11,4 @@
 - [API.single(statement, parameters, callback);](https://github.com/Bizarrus/UserApps-API/wiki/API:-Single-Result)
 - [API.fetch(statement, parameters, callback);](https://github.com/Bizarrus/UserApps-API/wiki/Results)
 - [API.count(statement, parameters, callback);](https://github.com/Bizarrus/UserApps-API/wiki/Count-results)
+- [API.update(table, reference, parameters, callback);](https://github.com/Bizarrus/UserApps-API/wiki/Update-entries-rows)
