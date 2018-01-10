@@ -13,12 +13,12 @@ The `data` parameter on your `Callback` will return a `Numeric` value.
 
 ## Examples
 ```javascript
-API.fetch('SELECT * FROM `yourTable`', {}, function onSuccess(count) {
+API.count('SELECT * FROM `yourTable`', {}, function onSuccess(count) {
 
 });
 ```
 ```javascript
-API.fetch('SELECT * FROM `yourTable` WHERE `gender`=:gender', {
+API.count('SELECT * FROM `yourTable` WHERE `gender`=:gender', {
 	gender: 'MALE'
 }, function onSuccess(count) {
 	
