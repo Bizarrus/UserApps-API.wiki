@@ -7,8 +7,8 @@
 
 ### API
 - [Overview](https://github.com/Bizarrus/UserApps-API/wiki/API:-Overview)
-- [API.setConnection(domain, secured);](https://github.com/Bizarrus/UserApps-API/wiki/API:-setConnection)
-- [API.single(statement, parameters, callback);](https://github.com/Bizarrus/UserApps-API/wiki/API:-Single-Result)
-- [API.fetch(statement, parameters, callback);](https://github.com/Bizarrus/UserApps-API/wiki/Results)
-- [API.count(statement, parameters, callback);](https://github.com/Bizarrus/UserApps-API/wiki/Count-results)
-- [API.update(table, reference, parameters, callback);](https://github.com/Bizarrus/UserApps-API/wiki/Update-entries-rows)
+- [setConnection(domain, secured)](https://github.com/Bizarrus/UserApps-API/wiki/API:-setConnection)
+- [single(statement, parameters, callback)](https://github.com/Bizarrus/UserApps-API/wiki/API:-Single-Result)
+- [fetch(statement, parameters, callback)](https://github.com/Bizarrus/UserApps-API/wiki/Results)
+- [count(statement, parameters, callback)](https://github.com/Bizarrus/UserApps-API/wiki/Count-results)
+- [update(table, reference, parameters, callback)](https://github.com/Bizarrus/UserApps-API/wiki/Update-entries-rows)
