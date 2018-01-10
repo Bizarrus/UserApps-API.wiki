@@ -1,4 +1,4 @@
-## Database
+## :briefcase: Database
 **Name** | **Default** | **Type** | **Description**
 ---|---|---|---
 DATABASE_HOSTNAME|`localhost`|`String`|The name of your MySQL-Server
@@ -7,7 +7,7 @@ DATABASE_NAME|`<NAME>`|`String`|The database on your MySQL-Server
 DATABASE_USERNAME|`<USER>`|`String`|The username of your MySQL-Account
 DATABASE_PASSWORD|`<PASS>`|`String`|The passworf of your MySQL-User
 
-## Improvements
+## :candy: Improvements
 **Name** | **Default** | **Type** | **Description**
 ---|---|---|---
 CHARSET_OUTPUT|`UTF-8`|`String`|Output encoding for the API
@@ -15,7 +15,7 @@ CHARSET_DATABASE|`utf8`|`String`|Encoding of your MySQL-Server
 DEBUG|`false`|`Boolean`|Enable/Disable debug mode
 PRETTY_OUTPUT|`false`|`Boolean`|This option is only for debugging a nice-to-have! If you're using the API on productive systems, disable it to save lot's of memory...
 
-## Security
+## :children_crossing: Security
 **Name** | **Default** | **Type** | **Description**
 ---|---|---|---
 HTTPS_ONLY|`true`|`Boolean`|Check if the API-Request is only via `https://` available
