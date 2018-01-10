@@ -5,7 +5,7 @@ API.update(table, reference, parameters, callback);
 **Variable** | **Default** | **Type** | **Description**
 ---|---|---|---
 **table**|`<MySQL-Table>`|`String`|Your MySQL-Table
-**reference**|`{}`|`Object`|Reference of entry/row to update
+**reference**|`<MySQL-Column>`|`String`|Reference of entry/row to update
 **data**|`{}`|`Object`|Some data there will be updated **inclusive** the reference
 **callback**|`<Callback>`|`Function`|Callback with the result
 
