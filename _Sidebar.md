@@ -1,0 +1,6 @@
+### Configuration
+- [Overview](https://github.com/Bizarrus/UserApps-API/wiki/Configuration---Overview)
+- [Allowed Channels](https://github.com/Bizarrus/UserApps-API/wiki/Configuration:-Allowed-Channels)
+- [Allowed ChatServers](https://github.com/Bizarrus/UserApps-API/wiki/Configuration:-Allowed-ChatServers)
+- [Allowed Developers](https://github.com/Bizarrus/UserApps-API/wiki/Configuration:-Allowed-Developers)
+- [Allowed UserApps](https://github.com/Bizarrus/UserApps-API/wiki/Configuration:-Allowed-UserApps)
