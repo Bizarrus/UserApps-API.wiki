@@ -8,6 +8,9 @@ API.single(statement, parameters, callback);
 **parameters**|`{}`|`Object`|Parameters for your MySQL-Query
 **callback**|`<Callback>`|`Function`|Callback with the result
 
+## Returns
+The `data` parameter on your `Callback` will return `null` if no rows/entries found or a `Object` with the single result.
+
 ## Examples
 ```javascript
 API.single('SELECT * FROM `yourTable` WHERE `id`=:id', {
