@@ -1,0 +1,1 @@
+<p align="center"><b>Created with <img src="https://cdn.knuddelscom.de/res/pics/sm_inlove_04.gif" alt="Love"> for Knuddels.de</b></p>
