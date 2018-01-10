@@ -1,5 +1,3 @@
-# Configuration: Allowed ChatServers
-
 Check if the Request comes from allowed ChatServers.
 ## Possible Values
 **Value** | **Type** | **Description**
