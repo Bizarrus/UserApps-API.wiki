@@ -23,6 +23,6 @@ USERAGENT_APPSERVER|`true`|`Boolean`|Check if the Request contains a valid UserA
 APPSERVER_VERSIO|`true`|`Boolean`|Check if the Request contains a valid AppServer version.<br>**NOTE:** This option has no affects if `USERAGENT_APPSERVER` is disabled!
 CHATSERVER_VERSION|`true`|`Boolean`| Check if the Request contains a valid ChatServer version.<br>**NOTE:** This option has no affects if `USERAGENT_APPSERVER` is disabled!
 ALLOWED_CHATSERVERS|`false`|`Comma-Separated list`|Check if the Request comes from allowed ChatServers. [More Informations](https://github.com/Bizarrus/UserApps-API/wiki/Configuration:-Allowed-ChatServers)
-ALLOWED_DEVELOPERS|`true`|`Boolean`|Check allowed developers.<br>**NOTE:** All possible/whitelisted user-id's must be defined in your `knuddelsAccess.txt` [More Informations](#)
-ALLOWED_CHANNELS|`false`|`Boolean`|Check allowed channels.<br>**NOTE:** All possible/whitelisted channels's must be defined in your `knuddelsAccess.txt` [More Informations](#)
-ALLOWED_APPS|`false`|`Boolean`|Check allowed Apps.<br>**NOTE:** All possible/whitelisted UserApps must be defined in your `knuddelsAccess.txt` [More Informations](#)
+ALLOWED_DEVELOPERS|`true`|`Boolean`|Check allowed developers.<br>**NOTE:** All possible/whitelisted user-id's must be defined in your `knuddelsAccess.txt` [More Informations](https://github.com/Bizarrus/UserApps-API/wiki/Configuration:-Allowed-Developers)
+ALLOWED_CHANNELS|`false`|`Boolean`|Check allowed channels.<br>**NOTE:** All possible/whitelisted channels's must be defined in your `knuddelsAccess.txt` [More Informations](https://github.com/Bizarrus/UserApps-API/wiki/Configuration:-Allowed-Channels)
+ALLOWED_APPS|`false`|`Boolean`|Check allowed Apps.<br>**NOTE:** All possible/whitelisted UserApps must be defined in your `knuddelsAccess.txt` [More Informations](https://github.com/Bizarrus/UserApps-API/wiki/Configuration:-Allowed-UserApps)
