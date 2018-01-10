@@ -1,3 +1,5 @@
+On your `config.php` you have lot's of settings. Here an detailed overview:
+
 ## :briefcase: Database
 **Name** | **Default** | **Type** | **Description**
 ---|---|---|---
