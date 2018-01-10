@@ -1,6 +1,6 @@
 Check allowed channels.
 
-**NOTE:** All possible/whitelisted channels's must be defined in your `knuddelsAccess.txt`!
+:eight_pointed_black_star: **NOTE:** All possible/whitelisted channels's must be defined in your `knuddelsAccess.txt`!
 For each Line, you must define `# Channel: <CHANNEL>` or you can whitelist all Channels with `# Channel: *`
 
 ## Examples (`knuddelsAccess.txt`)
