@@ -12,3 +12,4 @@
 - [fetch(statement, parameters, callback)](https://github.com/Bizarrus/UserApps-API/wiki/Results)
 - [count(statement, parameters, callback)](https://github.com/Bizarrus/UserApps-API/wiki/Count-results)
 - [update(table, reference, parameters, callback)](https://github.com/Bizarrus/UserApps-API/wiki/Update-entries)
+- [remove(table, parameters, callback)](https://github.com/Bizarrus/UserApps-API/wiki/Remove-entries)
