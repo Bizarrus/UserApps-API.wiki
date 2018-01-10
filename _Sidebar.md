@@ -7,3 +7,4 @@
 
 ### API
 - [Overview](https://github.com/Bizarrus/UserApps-API/wiki/API:-Overview)
+- [API.setConnection(domain, secured);](https://github.com/Bizarrus/UserApps-API/wiki/API:-setConnection)
