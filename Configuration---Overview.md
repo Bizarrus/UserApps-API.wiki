@@ -1,5 +1,3 @@
-# Configuration
-
 ## Database
 **Name** | **Default** | **Type** | **Description**
 ---|---|---|---
