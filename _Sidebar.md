@@ -8,3 +8,4 @@
 ### API
 - [Overview](https://github.com/Bizarrus/UserApps-API/wiki/API:-Overview)
 - [API.setConnection(domain, secured);](https://github.com/Bizarrus/UserApps-API/wiki/API:-setConnection)
+- [API.single(statement, parameters, callback);](https://github.com/Bizarrus/UserApps-API/wiki/API:-Single-Result)
