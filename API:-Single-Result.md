@@ -16,9 +16,11 @@ API.single('SELECT * FROM `yourTable` WHERE `id`=:id', {
 	// Your result
 });
 ```
+```javascript
 API.single('SELECT * FROM `yourTable` WHERE `col1`=:test AND `col2`=:time', {
 	test: 123,
 	time: 'NOW()'
 }, function onSuccess(data) {
 	// Your result
 });
+```
