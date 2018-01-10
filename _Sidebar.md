@@ -4,3 +4,6 @@
 - [Allowed ChatServers](https://github.com/Bizarrus/UserApps-API/wiki/Configuration:-Allowed-ChatServers)
 - [Allowed Developers](https://github.com/Bizarrus/UserApps-API/wiki/Configuration:-Allowed-Developers)
 - [Allowed UserApps](https://github.com/Bizarrus/UserApps-API/wiki/Configuration:-Allowed-UserApps)
+
+### API
+- [Overview](https://github.com/Bizarrus/UserApps-API/wiki/API:-Overview)
